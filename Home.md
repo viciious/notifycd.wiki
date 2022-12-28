@@ -1,1 +1,1 @@
-Welcome to the notifycd wiki!
+Welcome to the Notify CD Player wiki!
