@@ -18,3 +18,7 @@ Options Dialog
 Database Editor
 
 ![Database Editor](https://user-images.githubusercontent.com/1173058/209843131-9dfeccde-447a-4d36-9cd6-07e0f584c09f.png)
+
+Skip dialog
+
+![Skip dialog](https://user-images.githubusercontent.com/1173058/209843299-3aed9d53-8c77-4a2c-99bb-df00de2598f8.png)
